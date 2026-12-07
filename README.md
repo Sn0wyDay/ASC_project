@@ -29,6 +29,7 @@
 | [CVE-2020-13790](cve/CVE-2020-13790.md) | CWE-125 | OOB Read | libjpeg-turbo | Hwajin |
 | [CVE-2020-17541](cve/CVE-2020-17541.md) | CWE-787 | OOB Write | libjpeg-turbo | 오동규 |
 | [CVE-2022-34526](cve/CVE-2022-34526.md) | CWE-787 | OOB Write | libtiff | 오동규 |
+| [CVE-2022-3970](cve/CVE-2022-3970.md) | CWE-189 | Integer Overflow | libtiff | 이지원 |
 | [CVE-2023-25433](cve/CVE-2023-25433.md) | CWE-120 | Heap Buffer Overflow | libtiff | 안민기 |
 | [CVE-2023-26965](cve/CVE-2023-26965.md) | CWE-787 | Use After Free | libtiff | 이지원  |
 | [CVE-2023-2804](cve/CVE-2023-2804.md) | CWE-125 | OOB Read | libjpeg-turbo | 오동규 |
